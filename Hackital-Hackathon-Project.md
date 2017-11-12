@@ -113,3 +113,13 @@ Uses the packages SnowballC, Wordloud, and Tm in R to first clean tweets, create
 
 Final portion of project. First cleans up the tweets again, for example removing emoji and exclamation points to make it easier to analyze sentiment. Secondly creates a function via the usage of positive and negative words provided from [AFINN](http://www2.imm.dtu.dk/pubdb/views/publication_details.php?id=6010) to create a score from -5 to 5 being most negative to most positive. Then creates the variable tweets which is made up of 10,000 tweets related to Ethereum, I looked at the score of the tweets, created a histogram, summary to look at several statistics, and created a few charts.
 
+`
+    ggplot(data = analysis) + 
+  geom_bar(mapping = aes(x = score)) +
+  theme_economist()`
+
+Code to make a histogram with ggplot and uses ggtheme to get a economist theme for the plot. 
+
+
+
+
